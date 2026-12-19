@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-19
+
 ### Added
 
 - Dynamic tariff device: gross price now and next price (EUR/kWh) from the German day-ahead spot market (aWATTar), with configurable surcharges and VAT.
@@ -23,4 +25,5 @@ the notes of the version's GitHub Release.
 - Removed the template demo code (weather station, plug, light, camera, motion sensor).
 - The SDK `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
 
-[Unreleased]: https://github.com/gboulvin/gladys-vattenfall-deutschland/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-vattenfall-deutschland/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-vattenfall-deutschland/releases/tag/v1.1.0
