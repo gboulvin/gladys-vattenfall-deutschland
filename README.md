@@ -1,12 +1,8 @@
 # Vattenfall Deutschland
 
-Contrat dynamique
-
-_Intégration Vattenfall Deutschland pour Gladys Assistant._
+Dynamic electricity tariff for Gladys Assistant: German day-ahead spot prices turned into your gross price per kWh, energy contract costs, scene triggers and actions, and a dashboard widget. Cloud access, Germany only.
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
-
-> Status: in development. Follow the progress in the [issues](https://github.com/gboulvin/gladys-vattenfall-deutschland/issues).
 
 ## Install
 
