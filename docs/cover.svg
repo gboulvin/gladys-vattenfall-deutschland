@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#FFDA00"/>
+  <rect x="0" y="0" width="800" height="534" fill="url(#g)"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE94D" stop-opacity="0.6"/><stop offset="1" stop-color="#FFDA00" stop-opacity="0"/></linearGradient></defs>
+  <circle cx="690" cy="110" r="56" fill="#1D1D5C"/>
+  <path d="M703 70 L668 118 H692 L680 152 L718 100 H693 Z" fill="#FFDA00"/>
+  <text x="60" y="110" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#1D1D5C">Vattenfall</text>
+  <text x="60" y="178" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#1D1D5C">Deutschland</text>
+  <text x="62" y="222" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#1D1D5C">Dynamic tariff · Dynamischer Stromtarif</text>
+  <line x1="50" y1="470" x2="750" y2="470" stroke="#1D1D5C" stroke-width="3"/>
+    <rect x="60" y="394" width="22" height="76" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="89" y="405" width="22" height="65" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="118" y="413" width="22" height="57" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="147" y="428" width="22" height="42" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="176" y="443" width="22" height="27" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="205" y="451" width="22" height="19" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="234" y="436" width="22" height="34" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="263" y="405" width="22" height="65" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="292" y="367" width="22" height="103" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="321" y="337" width="22" height="133" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="350" y="356" width="22" height="114" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="379" y="383" width="22" height="87" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="408" y="402" width="22" height="68" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="437" y="417" width="22" height="53" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="466" y="424" width="22" height="46" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="495" y="409" width="22" height="61" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="524" y="375" width="22" height="95" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="553" y="322" width="22" height="148" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="582" y="295" width="22" height="175" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="611" y="318" width="22" height="152" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="640" y="352" width="22" height="118" rx="4" fill="#E8462F" opacity="0.9"/>
+  <rect x="669" y="379" width="22" height="91" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="698" y="394" width="22" height="76" rx="4" fill="#1D1D5C" opacity="0.9"/>
+  <rect x="727" y="402" width="22" height="68" rx="4" fill="#1D1D5C" opacity="0.9"/>
+</svg>

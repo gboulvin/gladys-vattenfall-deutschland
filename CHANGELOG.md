@@ -12,6 +12,15 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Vattenfall Deutschland integration, created from the Gladys JavaScript template.
+- Dynamic tariff device: gross price now and next price (EUR/kWh) from the German day-ahead spot market (aWATTar), with configurable surcharges and VAT.
+- Energy contract template "Vattenfall dynamic tariff" (delegated pricing: half-hourly cost and current price) and the `spot-de` tariff calendar.
+- Scene triggers `cheap_price_started` and `prices_updated`, scene actions `refresh_prices` and `find_cheapest_window`, dashboard widget `tariff_status`.
+- Manifest texts and documentation in English, French, German and Spanish; the integration is cloud-only and limited to Germany.
+- Cover image drawn for the integration.
+
+### Changed
+
+- Removed the template demo code (weather station, plug, light, camera, motion sensor).
+- The SDK `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
 
 [Unreleased]: https://github.com/gboulvin/gladys-vattenfall-deutschland/commits/main
