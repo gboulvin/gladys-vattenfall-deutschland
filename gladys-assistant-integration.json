@@ -8,8 +8,8 @@
     "de": "Dynamischer Stromtarif: aktuelle Spotpreise und Vertragskosten.",
     "es": "Tarifa eléctrica dinámica: precios spot en vivo y costes."
   },
-  "version": "1.1.0",
-  "docker_image": "ghcr.io/gboulvin/gladys-vattenfall-deutschland:1.1.0",
+  "version": "1.1.1",
+  "docker_image": "ghcr.io/gboulvin/gladys-vattenfall-deutschland:1.1.1",
   "gladys_version": ">=5.3.0",
   "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-vattenfall-deutschland/main/cover.png",
   "categories": ["energy"],
